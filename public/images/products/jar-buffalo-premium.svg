@@ -1,0 +1,66 @@
+<svg width="460" height="460" viewBox="0 0 460 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="glass-p2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fffdf9" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#f5e6cc" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="ghee-p2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f2e2b0"/>
+      <stop offset="100%" stop-color="#dcb968"/>
+    </linearGradient>
+    <linearGradient id="lid-p2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5a4a4a"/>
+      <stop offset="100%" stop-color="#3b2f2f"/>
+    </linearGradient>
+    <linearGradient id="ribbon-p2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8a7050"/>
+      <stop offset="100%" stop-color="#6b5638"/>
+    </linearGradient>
+    <radialGradient id="knob-p2" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#f2cd6b"/>
+      <stop offset="100%" stop-color="#b8860b"/>
+    </radialGradient>
+    <radialGradient id="glow-p2" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#8a7050" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8a7050" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGrad-p2" cx="50%" cy="20%" r="100%">
+      <stop offset="0%" stop-color="#f6ecd8"/>
+      <stop offset="100%" stop-color="#e6d6b8"/>
+    </radialGradient>
+  </defs>
+  
+  <ellipse cx="230" cy="396.0" rx="135.20000000000002" ry="16" fill="#3b2f2f" opacity="0.14"/>
+  <circle cx="230" cy="260.0" r="234.0" fill="url(#glow-p2)"/>
+  
+      <path d="M200,92.0 c-10,-14 10,-24 0,-40" stroke="#8a7050" stroke-width="3" fill="none" opacity="0.22" stroke-linecap="round"/>
+      <path d="M258,96.0 c10,-12 -8,-22 2,-38" stroke="#8a7050" stroke-width="3" fill="none" opacity="0.22" stroke-linecap="round"/>
+    
+  <rect x="155.0" y="92.0" width="150.0" height="42" rx="16" fill="url(#lid-p2)"/>
+  <line x1="169.0" y1="108.0" x2="291.0" y2="108.0" stroke="#fff8e7" stroke-width="1.5" opacity="0.15"/>
+  <line x1="169.0" y1="118.0" x2="291.0" y2="118.0" stroke="#fff8e7" stroke-width="1.5" opacity="0.15"/>
+  <circle cx="230" cy="88.0" r="13" fill="url(#knob-p2)"/>
+  <rect x="170.0" y="126.0" width="120.0" height="50" rx="14" fill="url(#glass-p2)" stroke="#6b5638" stroke-width="1.5" opacity="0.95"/>
+  
+  <rect x="100.0" y="150.0" width="260.0" height="220.0" rx="46" fill="url(#glass-p2)" stroke="#6b5638" stroke-width="1.5"/>
+  <rect x="112.0" y="211.60000000000002" width="236.0" height="136.4" rx="34" fill="url(#ghee-p2)"/>
+  <ellipse cx="230" cy="216.0" rx="98.8" ry="10" fill="#ffffff" opacity="0.35"/>
+  <g transform="rotate(-2 230 264.4)">
+    <rect x="96.0" y="224.4" width="276.0" height="88.0" rx="12" fill="#3b2f2f" opacity="0.12"/>
+    <rect x="92.0" y="220.4" width="276.0" height="88.0" rx="12" fill="url(#ribbon-p2)"/>
+    <circle cx="158.24" cy="266.16" r="29.92" fill="#fff8e7"/>
+    <g transform="translate(147.24,255.16000000000003) scale(0.92)" color="#6b5638">
+      
+      <path d="M3 8.5c3-4 7.5-4 9.5-.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+      <path d="M21 8.5c-3-4-7.5-4-9.5-.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+      <circle cx="12" cy="15" r="5.2" stroke="currentColor" stroke-width="2" fill="none"/>
+      <circle cx="9.6" cy="15" r="0.7" fill="currentColor"/>
+      <circle cx="14.4" cy="15" r="0.7" fill="currentColor"/>
+    
+    </g>
+    <text x="218.96" y="257.36" font-family="Georgia, 'Playfair Display', serif" font-size="15" font-weight="700" fill="#fff8e7" letter-spacing="0.5">GAUSHALA PURE</text>
+    <text x="218.96" y="280.24" font-family="Arial, sans-serif" font-size="10.5" fill="#fff8e7" opacity="0.85" letter-spacing="1.2">BUFFALO MILK</text>
+  </g>
+  <rect x="184" y="340.0" width="92" height="26" rx="13" fill="#3b2f2f"/>
+  <text x="230" y="358.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#f2cd6b" letter-spacing="1">500 ML</text>
+</svg>

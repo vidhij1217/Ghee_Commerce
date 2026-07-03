@@ -1,0 +1,64 @@
+<svg width="640" height="520" viewBox="0 0 640 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGrad-wcu" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff3d1"/>
+      <stop offset="100%" stop-color="#f5e6cc"/>
+    </linearGradient>
+    <radialGradient id="sunGrad-wcu" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#f2cd6b"/>
+      <stop offset="55%" stop-color="#d4a017"/>
+      <stop offset="100%" stop-color="#b8860b"/>
+    </radialGradient>
+    <linearGradient id="fieldGrad-wcu" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8a9a52"/>
+      <stop offset="100%" stop-color="#6b7a3a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="520" fill="url(#skyGrad-wcu)"/>
+  <g stroke="#3b2f2f" stroke-width="2" opacity="0.15">
+    <circle cx="332.8" cy="239.20000000000002" r="246.0"/>
+    <circle cx="332.8" cy="239.20000000000002" r="246.0" stroke-dasharray="2 11"/>
+  </g>
+  <g stroke="#b8860b" stroke-width="5" stroke-linecap="round" opacity="0.85">
+    <line x1="332.8" y1="-14.799999999999983" x2="332.8" y2="-34.79999999999998"/>
+    <line x1="461.76" y1="-4.799999999999983" x2="495.04" y2="-24.799999999999983"/>
+    <line x1="203.84" y1="-4.799999999999983" x2="170.56" y2="-24.799999999999983"/>
+    <line x1="530.4" y1="25.200000000000017" x2="574.0799999999999" y2="11.200000000000017"/>
+    <line x1="135.20000000000002" y1="25.200000000000017" x2="91.52000000000004" y2="11.200000000000017"/>
+  </g>
+  <circle cx="332.8" cy="239.20000000000002" r="208.0" fill="url(#sunGrad-wcu)"/>
+  <circle cx="266.24" cy="160.16000000000003" r="33.28" fill="#fff8e7" opacity="0.35"/>
+
+  <!-- farm silhouette on the horizon -->
+  <g transform="translate(124.80000000000001,297.44000000000005)">
+    <path d="M0,149.76 L416.0,149.76 L416.0,187.20000000000002 Q208.0,218.4 0,187.20000000000002 Z" fill="url(#fieldGrad-wcu)"/>
+    <!-- hut / barn -->
+    <g transform="translate(58.24000000000001,58.24000000000001)">
+      <rect x="0" y="58.24000000000001" width="87.36" height="70.72" fill="#3b2f2f"/>
+      <path d="M-6,58.24000000000001 L43.68,12.48 L99.84,58.24000000000001 Z" fill="#8a5a2b"/>
+      <rect x="31.2" y="87.36" width="24.96" height="41.6" fill="#fff8e7" opacity="0.8"/>
+    </g>
+    <!-- tree -->
+    <g transform="translate(191.36,37.44)">
+      <rect x="10.4" y="58.24000000000001" width="10.4" height="45.76" fill="#6b4423"/>
+      <circle cx="15.6" cy="45.76" r="33.28" fill="#6b7a3a"/>
+      <circle cx="4.16" cy="62.4" r="24.96" fill="#7c8c4a"/>
+    </g>
+    <!-- grazing cow silhouette -->
+    <g transform="translate(266.24,104.0)" fill="#3b2f2f">
+      <ellipse cx="45.76" cy="20.8" rx="49.92" ry="27.04"/>
+      <circle cx="95.68" cy="4.16" r="20.8"/>
+      <path d="M83.2,-8.32 q6.24,-16.64 18.72,-10.4" stroke="#3b2f2f" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <rect x="8.32" y="37.44" width="10.4" height="29.120000000000005"/>
+      <rect x="33.28" y="41.6" width="10.4" height="24.96"/>
+      <rect x="58.24000000000001" y="41.6" width="10.4" height="24.96"/>
+      <rect x="79.04" y="37.44" width="10.4" height="29.120000000000005"/>
+    </g>
+  </g>
+
+  <!-- droplet emblem bottom corner -->
+  <g transform="translate(482.56,418.08000000000004) scale(1.4)">
+    <path d="M0,-14 C6,-4 12,4 12,10 A12,12 0 1 1 -12,10 C-12,4 -6,-4 0,-14 Z" fill="#fff8e7" stroke="#b8860b" stroke-width="1.4"/>
+    <ellipse cx="-3.5" cy="4" rx="2.2" ry="3.4" fill="#ffffff" opacity="0.7"/>
+  </g>
+</svg>

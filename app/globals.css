@@ -1,0 +1,197 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Brand Colors - Premium Organic Ghee */
+  --background: #fff8e7;
+  --foreground: #3b2f2f;
+  --card: #ffffff;
+  --card-foreground: #3b2f2f;
+  --popover: #ffffff;
+  --popover-foreground: #3b2f2f;
+  --primary: #3b2f2f;
+  --primary-foreground: #fff8e7;
+  --secondary: #f5e6cc;
+  --secondary-foreground: #3b2f2f;
+  --muted: #f5e6cc;
+  --muted-foreground: #6b5c5c;
+  --accent: #d4a017;
+  --accent-foreground: #3b2f2f;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #e8dcc8;
+  --input: #e8dcc8;
+  --ring: #d4a017;
+  --radius: 0.75rem;
+  
+  /* Custom Brand Tokens */
+  --cream: #fff8e7;
+  --gold: #d4a017;
+  --gold-light: #e8b832;
+  --gold-dark: #b8860b;
+  --brown: #3b2f2f;
+  --brown-light: #5a4a4a;
+  --beige: #f5e6cc;
+  --beige-light: #faf4e8;
+  --warm-white: #fffdf9;
+}
+
+@theme inline {
+  --font-sans: 'Poppins', system-ui, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-mono: 'Geist Mono', monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  
+  /* Brand Colors */
+  --color-cream: var(--cream);
+  --color-gold: var(--gold);
+  --color-gold-light: var(--gold-light);
+  --color-gold-dark: var(--gold-dark);
+  --color-brown: var(--brown);
+  --color-brown-light: var(--brown-light);
+  --color-beige: var(--beige);
+  --color-beige-light: var(--beige-light);
+  --color-warm-white: var(--warm-white);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--beige);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gold);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold-dark);
+}
+
+/* Selection Color */
+::selection {
+  background: var(--gold);
+  color: var(--brown);
+}
+
+/* Admin Dashboard Colors */
+:root {
+  --admin-cream: #fff8e7;
+  --admin-gold: #d4a017;
+  --admin-beige: #f5e6cc;
+  --admin-brown: #3b2f2f;
+  --admin-border: #e8dcc8;
+}
+
+@theme inline {
+  --color-admin-cream: var(--admin-cream);
+  --color-admin-gold: var(--admin-gold);
+  --color-admin-beige: var(--admin-beige);
+  --color-admin-brown: var(--admin-brown);
+  --color-admin-border: var(--admin-border);
+}
+
+/* ---------------------------------------------------
+   Depth & 3D polish utilities
+--------------------------------------------------- */
+.perspective {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* Soft glassmorphism surface used for floating badges / nav */
+.glass-panel {
+  background: color-mix(in srgb, var(--warm-white) 72%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid color-mix(in srgb, var(--gold) 18%, transparent);
+}
+
+/* Layered gold-tinted shadow for elevated cards (jars, product tiles) */
+.shadow-gold-lg {
+  box-shadow:
+    0 2px 8px -2px rgba(59, 47, 47, 0.08),
+    0 16px 40px -12px rgba(212, 160, 23, 0.28);
+}
+
+/* Gentle ambient float, distinct timing from the existing .animate-float */
+@keyframes driftY {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+.animate-drift {
+  animation: driftY 5s ease-in-out infinite;
+}
+
+/* Respect reduced-motion preferences across the whole site */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Visible keyboard focus ring in brand gold, on top of browser defaults */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+  border-radius: 4px;
+}

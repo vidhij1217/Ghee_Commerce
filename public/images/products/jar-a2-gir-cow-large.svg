@@ -1,0 +1,66 @@
+<svg width="460" height="460" viewBox="0 0 460 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="glass-p4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fffdf9" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#f5e6cc" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="ghee-p4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f2cd6b"/>
+      <stop offset="100%" stop-color="#d4a017"/>
+    </linearGradient>
+    <linearGradient id="lid-p4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5a4a4a"/>
+      <stop offset="100%" stop-color="#3b2f2f"/>
+    </linearGradient>
+    <linearGradient id="ribbon-p4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4a017"/>
+      <stop offset="100%" stop-color="#b8860b"/>
+    </linearGradient>
+    <radialGradient id="knob-p4" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#f2cd6b"/>
+      <stop offset="100%" stop-color="#b8860b"/>
+    </radialGradient>
+    <radialGradient id="glow-p4" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#d4a017" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#d4a017" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGrad-p4" cx="50%" cy="20%" r="100%">
+      <stop offset="0%" stop-color="#fff3d1"/>
+      <stop offset="100%" stop-color="#f5e6cc"/>
+    </radialGradient>
+  </defs>
+  
+  <ellipse cx="230" cy="396.0" rx="151.42400000000004" ry="16" fill="#3b2f2f" opacity="0.14"/>
+  <circle cx="230" cy="246.79999999999998" r="262.08000000000004" fill="url(#glow-p4)"/>
+  
+      <path d="M200,65.59999999999997 c-10,-14 10,-24 0,-40" stroke="#d4a017" stroke-width="3" fill="none" opacity="0.22" stroke-linecap="round"/>
+      <path d="M258,69.59999999999997 c10,-12 -8,-22 2,-38" stroke="#d4a017" stroke-width="3" fill="none" opacity="0.22" stroke-linecap="round"/>
+    
+  <rect x="152.0" y="65.59999999999997" width="156.0" height="42" rx="16" fill="url(#lid-p4)"/>
+  <line x1="166.0" y1="81.59999999999997" x2="294.0" y2="81.59999999999997" stroke="#fff8e7" stroke-width="1.5" opacity="0.15"/>
+  <line x1="166.0" y1="91.59999999999997" x2="294.0" y2="91.59999999999997" stroke="#fff8e7" stroke-width="1.5" opacity="0.15"/>
+  <circle cx="230" cy="61.599999999999966" r="13" fill="url(#knob-p4)"/>
+  <rect x="167.0" y="99.59999999999997" width="126.0" height="50" rx="14" fill="url(#glass-p4)" stroke="#b8860b" stroke-width="1.5" opacity="0.95"/>
+  
+  <rect x="84.39999999999998" y="123.59999999999997" width="291.20000000000005" height="246.40000000000003" rx="46" fill="url(#glass-p4)" stroke="#b8860b" stroke-width="1.5"/>
+  <rect x="96.39999999999998" y="192.59199999999998" width="267.20000000000005" height="152.76800000000003" rx="34" fill="url(#ghee-p4)"/>
+  <ellipse cx="230" cy="197.51999999999998" rx="110.65600000000002" ry="10" fill="#ffffff" opacity="0.35"/>
+  <g transform="rotate(-2 230 251.72799999999998)">
+    <rect x="80.39999999999998" y="206.44799999999998" width="307.20000000000005" height="98.56000000000002" rx="12" fill="#3b2f2f" opacity="0.12"/>
+    <rect x="76.39999999999998" y="202.44799999999998" width="307.20000000000005" height="98.56000000000002" rx="12" fill="url(#ribbon-p4)"/>
+    <circle cx="150.128" cy="253.6992" r="33.51040000000001" fill="#fff8e7"/>
+    <g transform="translate(139.128,242.6992) scale(0.92)" color="#b8860b">
+      
+      <path d="M7 10c-1.5-2-1-5 1-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+      <path d="M17 10c1.5-2 1-5-1-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+      <circle cx="12" cy="14.5" r="5.2" stroke="currentColor" stroke-width="2" fill="none"/>
+      <circle cx="9.6" cy="14.5" r="0.7" fill="currentColor"/>
+      <circle cx="14.4" cy="14.5" r="0.7" fill="currentColor"/>
+    
+    </g>
+    <text x="217.71200000000002" y="243.84319999999997" font-family="Georgia, 'Playfair Display', serif" font-size="15" font-weight="700" fill="#fff8e7" letter-spacing="0.5">GAUSHALA PURE</text>
+    <text x="217.71200000000002" y="269.4688" font-family="Arial, sans-serif" font-size="10.5" fill="#fff8e7" opacity="0.85" letter-spacing="1.2">A2 GIR COW</text>
+  </g>
+  <rect x="184" y="340.0" width="92" height="26" rx="13" fill="#3b2f2f"/>
+  <text x="230" y="358.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#f2cd6b" letter-spacing="1">1 LITRE</text>
+</svg>

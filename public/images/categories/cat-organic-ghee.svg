@@ -1,0 +1,70 @@
+<svg width="460" height="600" viewBox="0 0 480 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="glass-c3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fffdf9" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#f5e6cc" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="ghee-c3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f2cd6b"/>
+      <stop offset="100%" stop-color="#d4a017"/>
+    </linearGradient>
+    <linearGradient id="lid-c3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5a4a4a"/>
+      <stop offset="100%" stop-color="#3b2f2f"/>
+    </linearGradient>
+    <linearGradient id="ribbon-c3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c8c4a"/>
+      <stop offset="100%" stop-color="#5f6e35"/>
+    </linearGradient>
+    <radialGradient id="knob-c3" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#f2cd6b"/>
+      <stop offset="100%" stop-color="#b8860b"/>
+    </radialGradient>
+    <radialGradient id="glow-c3" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#7c8c4a" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7c8c4a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGrad-c3" cx="50%" cy="20%" r="100%">
+      <stop offset="0%" stop-color="#eef0d8"/>
+      <stop offset="100%" stop-color="#dfe3bd"/>
+    </radialGradient>
+  </defs>
+  
+      <rect width="480" height="600" fill="url(#bgGrad-c3)"/>
+      <circle cx="240" cy="150" r="230" fill="url(#glow-c3)" opacity="0.55"/>
+      <g stroke="#5f6e35" stroke-width="2" opacity="0.18">
+        <circle cx="240" cy="230" r="190"/>
+        <circle cx="240" cy="230" r="190" stroke-dasharray="2 10"/>
+      </g>
+    
+  <ellipse cx="240" cy="536.0" rx="135.20000000000002" ry="16" fill="#3b2f2f" opacity="0.14"/>
+  
+  
+      <path d="M210,232.0 c-10,-14 10,-24 0,-40" stroke="#7c8c4a" stroke-width="3" fill="none" opacity="0.22" stroke-linecap="round"/>
+      <path d="M268,236.0 c10,-12 -8,-22 2,-38" stroke="#7c8c4a" stroke-width="3" fill="none" opacity="0.22" stroke-linecap="round"/>
+    
+  <rect x="165.0" y="232.0" width="150.0" height="42" rx="16" fill="url(#lid-c3)"/>
+  <line x1="179.0" y1="248.0" x2="301.0" y2="248.0" stroke="#fff8e7" stroke-width="1.5" opacity="0.15"/>
+  <line x1="179.0" y1="258.0" x2="301.0" y2="258.0" stroke="#fff8e7" stroke-width="1.5" opacity="0.15"/>
+  <circle cx="240" cy="228.0" r="13" fill="url(#knob-c3)"/>
+  <rect x="180.0" y="266.0" width="120.0" height="50" rx="14" fill="url(#glass-c3)" stroke="#5f6e35" stroke-width="1.5" opacity="0.95"/>
+  
+  <rect x="110.0" y="290.0" width="260.0" height="220.0" rx="46" fill="url(#glass-c3)" stroke="#5f6e35" stroke-width="1.5"/>
+  <rect x="122.0" y="351.6" width="236.0" height="136.4" rx="34" fill="url(#ghee-c3)"/>
+  <ellipse cx="240" cy="356.0" rx="98.8" ry="10" fill="#ffffff" opacity="0.35"/>
+  <g transform="rotate(-2 240 404.4)">
+    <rect x="106.0" y="364.4" width="276.0" height="88.0" rx="12" fill="#3b2f2f" opacity="0.12"/>
+    <rect x="102.0" y="360.4" width="276.0" height="88.0" rx="12" fill="url(#ribbon-c3)"/>
+    <circle cx="168.24" cy="406.15999999999997" r="29.92" fill="#fff8e7"/>
+    <g transform="translate(157.24,395.15999999999997) scale(0.92)" color="#5f6e35">
+      
+      <path d="M4.5 12.5c0 4.4 3.6 7.5 7.5 7.5 0-4.4-3.1-7.5-7.5-7.5z" fill="currentColor" opacity="0.9"/>
+      <path d="M19.5 4c0 8.3-6.7 16-15 16C4.5 11.7 11.2 4 19.5 4z" fill="currentColor"/>
+    
+    </g>
+    <text x="228.96" y="397.35999999999996" font-family="Georgia, 'Playfair Display', serif" font-size="15" font-weight="700" fill="#fff8e7" letter-spacing="0.5">GAUSHALA PURE</text>
+    <text x="228.96" y="420.24" font-family="Arial, sans-serif" font-size="10.5" fill="#fff8e7" opacity="0.85" letter-spacing="1.2">CERTIFIED ORGANIC</text>
+  </g>
+  <rect x="194" y="480.0" width="92" height="26" rx="13" fill="#3b2f2f"/>
+  <text x="240" y="498.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#f2cd6b" letter-spacing="1">PURE & FRESH</text>
+</svg>
